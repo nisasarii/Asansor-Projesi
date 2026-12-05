@@ -1,0 +1,11 @@
+# Private keys and certificates
+*.key
+*.csr
+*.srl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+tempCodeRunnerFile.py
